@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.local.win11calculator.engine.CalculatorEngineTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2026-05-27T02:34:26" hostname="LIAO" time="0.018">
+  <properties/>
+  <testcase name="supportsScientificFunctionsAndAngleUnits" classname="com.local.win11calculator.engine.CalculatorEngineTest" time="0.014"/>
+  <testcase name="formatsDecimalResults" classname="com.local.win11calculator.engine.CalculatorEngineTest" time="0.001"/>
+  <testcase name="rejectsDivisionByZero" classname="com.local.win11calculator.engine.CalculatorEngineTest" time="0.001"/>
+  <testcase name="honorsOperatorPrecedence" classname="com.local.win11calculator.engine.CalculatorEngineTest" time="0.0"/>
+  <testcase name="rejectsInvalidFactorialInput" classname="com.local.win11calculator.engine.CalculatorEngineTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="launcher_accent">#0067C0</color>
+    <color name="launcher_bg">#F3F3F3</color>
+    <string name="app_name">计算器</string>
+    <style name="Theme.Win11Calculator" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:colorAccent">#0067C0</item>
+    </style>
+</resources>

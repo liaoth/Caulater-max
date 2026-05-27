@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.local.win11calculator.engine.ConversionEngineTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-05-27T02:34:26" hostname="LIAO" time="0.015">
+  <properties/>
+  <testcase name="convertsManualCurrencyRate" classname="com.local.win11calculator.engine.ConversionEngineTest" time="0.014"/>
+  <testcase name="convertsTemperatureWithSpecialFormula" classname="com.local.win11calculator.engine.ConversionEngineTest" time="0.0"/>
+  <testcase name="convertsLength" classname="com.local.win11calculator.engine.ConversionEngineTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
